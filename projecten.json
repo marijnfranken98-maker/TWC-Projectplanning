@@ -1,29 +1,37 @@
 {
- "bijgewerkt": "2026-11-17T09:55:35.947Z",
+ "bijgewerkt": "2026-12-07T12:08:46.565Z",
  "projecten": [
   {
-   "klant": "Geevers Auto Parts",
-   "project": "Printix Implementatie",
-   "wie": "Bas",
+   "klant": "Boss Machinery",
+   "project": "Netwerk de Locht",
+   "wie": "Ron",
    "type": "klant",
-   "start": "2026-11",
+   "start": "2026-12",
    "eind": "2026-12"
   },
   {
-   "klant": "TBRM-Engineering Solutions B.V.",
-   "project": "Verhuizing Achterdijk 33 Helmond",
-   "wie": "Dennis, Jelle B",
+   "klant": "Van Diessen Keukens B.V.",
+   "project": "Serverupdate 2016 naar 2019",
+   "wie": "Tom",
    "type": "klant",
-   "start": "2026-11",
+   "start": "2026-12",
+   "eind": "2027-1"
+  },
+  {
+   "klant": "FAAM Architects",
+   "project": "Eigen AI server",
+   "wie": "Luke, Bas",
+   "type": "klant",
+   "start": "2026-12",
    "eind": "2026-12"
   },
   {
-   "klant": "Arx Pinea Holding",
-   "project": "Uploadportaal",
-   "wie": "Luke",
+   "klant": "Metabletica",
+   "project": "Netwerk Ter Hofstadlaan",
+   "wie": "Tom, Bas",
    "type": "klant",
-   "start": "2026-10",
-   "eind": "2026-11"
+   "start": "2026-12",
+   "eind": "2026-12"
   },
   {
    "klant": "ASV Automobielbedrijven B.V.",
@@ -42,30 +50,6 @@
    "eind": "2026-12"
   },
   {
-   "klant": "Synaxion B.V.",
-   "project": "Uitfaseren servers",
-   "wie": "Bas",
-   "type": "klant",
-   "start": "2026-10",
-   "eind": "2026-11"
-  },
-  {
-   "klant": "TBRM-Engineering Solutions B.V.",
-   "project": "Implementatie Copilot",
-   "wie": "Rick",
-   "type": "klant",
-   "start": "2026-10",
-   "eind": "2026-11"
-  },
-  {
-   "klant": "BLDRS van Kasteren",
-   "project": "TWC Secure Connect",
-   "wie": "Bas",
-   "type": "klant",
-   "start": "2026-11",
-   "eind": "2026-11"
-  },
-  {
    "klant": "Connection-SGGZ",
    "project": "Vervanging netwerk locatie Kortenbos",
    "wie": "Mitchell, Dennis",
@@ -74,20 +58,20 @@
    "eind": "2026-12"
   },
   {
-   "klant": "Econox B.V.",
-   "project": "Code2 naar Exclaimer",
-   "wie": "Ian",
+   "klant": "Geevers Auto Parts",
+   "project": "Printix Implementatie",
+   "wie": "Bas",
    "type": "klant",
    "start": "2026-11",
-   "eind": "2026-11"
+   "eind": "2026-12"
   },
   {
-   "klant": "Tijger Invest B.V.",
-   "project": "TWC 365Beheer",
-   "wie": "Bart",
+   "klant": "TBRM-Engineering Solutions B.V.",
+   "project": "Verhuizing Achterdijk 33 Helmond",
+   "wie": "Dennis, Jelle B",
    "type": "klant",
    "start": "2026-11",
-   "eind": "2026-11"
+   "eind": "2026-12"
   },
   {
    "klant": "013 Poppodium",
@@ -138,20 +122,12 @@
    "eind": ""
   },
   {
-   "klant": "De Beerze B.V.",
-   "project": "TWC 365Beheer",
-   "wie": "Luke",
-   "type": "klant",
-   "start": "2026-11",
-   "eind": "2026-11"
-  },
-  {
    "klant": "Econox B.V.",
    "project": "Migratie UniFi controller",
-   "wie": "Joeï",
+   "wie": "Joeï, Bas",
    "type": "klant",
-   "start": "",
-   "eind": ""
+   "start": "2026-12",
+   "eind": "2027-1"
   },
   {
    "klant": "Metabletica",
@@ -178,12 +154,68 @@
    "eind": ""
   },
   {
+   "klant": "Arx Pinea Holding",
+   "project": "Uploadportaal",
+   "wie": "Luke",
+   "type": "klant",
+   "start": "2026-10",
+   "eind": "2026-12"
+  },
+  {
    "klant": "Geeqs",
    "project": "TWC Workplace",
    "wie": "Tom, Luke",
    "type": "klant",
    "start": "2026-10",
    "eind": "2026-10"
+  },
+  {
+   "klant": "Synaxion B.V.",
+   "project": "Uitfaseren servers",
+   "wie": "Bas",
+   "type": "klant",
+   "start": "2026-10",
+   "eind": "2026-12"
+  },
+  {
+   "klant": "TBRM-Engineering Solutions B.V.",
+   "project": "Implementatie Copilot",
+   "wie": "Rick",
+   "type": "klant",
+   "start": "2026-10",
+   "eind": "2026-12"
+  },
+  {
+   "klant": "BLDRS van Kasteren",
+   "project": "TWC Secure Connect",
+   "wie": "Bas",
+   "type": "klant",
+   "start": "2026-11",
+   "eind": "2026-11"
+  },
+  {
+   "klant": "De Beerze B.V.",
+   "project": "TWC 365Beheer",
+   "wie": "Luke",
+   "type": "klant",
+   "start": "2026-11",
+   "eind": "2026-12"
+  },
+  {
+   "klant": "Econox B.V.",
+   "project": "Code2 naar Exclaimer",
+   "wie": "Ian",
+   "type": "klant",
+   "start": "2026-11",
+   "eind": "2026-12"
+  },
+  {
+   "klant": "Tijger Invest B.V.",
+   "project": "TWC 365Beheer",
+   "wie": "Bart",
+   "type": "klant",
+   "start": "2026-11",
+   "eind": "2026-11"
   }
  ]
 }
